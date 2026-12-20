@@ -484,26 +484,6 @@
                     Sales and Service with Data 360 &rarr;
                 </a>
                </div>
-<pre><code>public class SalesServiceAgentConnector {
-    @InvocableMethod(label='Get Unified Customer Context' description='Retrieves unified sales and service metrics for agent grounding')
-    public static List&lt;CustomerContextResult&gt; getCustomerContext(List&lt;String&gt; accountIds) {
-        List&lt;CustomerContextResult&gt; results = new List&lt;CustomerContextResult&gt;();
-        for (String accId : accountIds) {
-            results.add(new CustomerContextResult(accId, 'Active Enterprise SLA', 450000.00, 0));
-        }
-        return results;
-    }
-    
-    public class CustomerContextResult {
-        @InvocableVariable public String accountId;
-        @InvocableVariable public String slaTier;
-        @InvocableVariable public Decimal openPipeline;
-        @InvocableVariable public Integer openCriticalCases;
-        public CustomerContextResult(String a, String s, Decimal p, Integer c) {
-            this.accountId = a; this.slaTier = s; this.openPipeline = p; this.openCriticalCases = c;
-        }
-    }
-}</code></pre>
             </section>
 
             <section id="lm-data360-solutionblueprint">
@@ -514,8 +494,7 @@
                     Loyalty Management and Data Cloud 360 Integration - Solution Blueprint &rarr;
                 </a>
                </div>
-
-            
+          
             </section>
 
 
@@ -524,7 +503,7 @@
                <p>Turning Unstructured Documents into Governed, Queryable Enterprise Records with Document AI in Data 360</p>
                <p>Organizations routinely receive mission-critical operational paperwork—purchase orders, invoices, bills of lading, and packing slips—as PDFs or scanned images. Document AI capabilities in Salesforce Data 360 (formerly Data Cloud) bring intelligent document processing directly into the unified data platform, extracting structured attributes and line items so CRM workflows, analytics, and AI agents can act on verified records without manual re-keying.</p>
                <div class="solution-link-card">
-                <a href="./Solutions/DocumentAIinData360.html.html">
+                <a href="./Solutions/DocumentAIinData360.html">
                     Document AI in Data 360 - Solution Blueprint &rarr;
                 </a>
                </div>
